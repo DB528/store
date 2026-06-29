@@ -1,0 +1,4 @@
+#Wordpress
+En wordpress hay dos partes importantes, uno son los temas y otro los plugins, aparte del html que se usa
+
+en mu plugins los plugins se cargan por defecto y no necesitan ser activados

@@ -1,0 +1,8 @@
+-------Docker-------
+Usar lenguaje .yml
+se crean volumenes para guardar la base de datos
+
+Run Docker
+    docker-compose up -d
+kill docker
+docker compose down
